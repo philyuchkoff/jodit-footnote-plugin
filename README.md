@@ -1,6 +1,6 @@
 # Jodit Footnote Plugin
 
-A plugin for [Jodit Editor](https://xdsoft.net/jodit/) v4 that adds a toolbar button to insert numbered footnotes.
+A plugin for [Jodit Editor](https://github.com/xdan/jodit) v4 that adds a toolbar button to insert numbered footnotes.
 
 ## Features
 
